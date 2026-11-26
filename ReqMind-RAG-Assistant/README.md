@@ -32,7 +32,7 @@ ReqMind is a Python prototype that uses Retrieval-Augmented Generation (RAG) to 
    pip install python-dotenv langchain-community langchain-text-splitters langchain-huggingface langchain-groq langchain-core langchain-classic chromadb sentence-transformers pypdf
    ```
 
-2. Create a folder named `data` inside the project folder and put `sample_requirements.pdf` inside it.
+2. The `data` folder contains a sample requirements PDF.
 3. Copy `.env.example` to a new file named `.env`. Add your own Groq API key to `.env`.
 4. Run the application:
 
